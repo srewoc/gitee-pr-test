@@ -1,0 +1,8 @@
+{
+  "port": 46657,
+  "webhookPassword": "在 Gitee webhook 设置里填写的密码",
+  "giteeToken": "",
+  "reviewTimeoutMs": 1800000,
+  "claudeArgs": [],
+  "dryRun": true
+}
